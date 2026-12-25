@@ -1,0 +1,65 @@
+# Flashxhealth - Robots Configuration (bots.txt / robots.txt)
+# Official Site: https://flashxhealth.com
+# Sitemap: https://flashxhealth.com/sitemap.xml
+
+User-agent: *
+Allow: /
+Allow: /store
+Allow: /checkout
+Allow: /p/
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /api/
+
+# AI Search & Large Language Model Crawlers (AIO Optimization)
+User-agent: GPTBot
+Allow: /
+Allow: /store
+Allow: /checkout
+Allow: /p/
+Disallow: /admin
+Disallow: /dashboard
+
+User-agent: ChatGPT-User
+Allow: /
+Allow: /store
+Allow: /checkout
+Allow: /p/
+Disallow: /admin
+Disallow: /dashboard
+
+User-agent: PerplexityBot
+Allow: /
+Allow: /store
+Allow: /checkout
+Allow: /p/
+Disallow: /admin
+Disallow: /dashboard
+
+User-agent: ClaudeBot
+Allow: /
+Allow: /store
+Allow: /checkout
+Allow: /p/
+Disallow: /admin
+Disallow: /dashboard
+
+User-agent: Google-Extended
+Allow: /
+Allow: /store
+Allow: /checkout
+Allow: /p/
+Disallow: /admin
+Disallow: /dashboard
+
+User-agent: Applebot-Extended
+Allow: /
+Allow: /store
+Allow: /checkout
+Allow: /p/
+Disallow: /admin
+Disallow: /dashboard
+
+# Host & Sitemap Directive
+Host: https://flashxhealth.com
+Sitemap: https://flashxhealth.com/sitemap.xml

@@ -1,0 +1,42 @@
+# FlashXHealth - Contactless Emergency Health Card (India)
+
+> FlashXHealth is an emergency medical identity system providing instant access to vital medical profiles via NFC (Near Field Communication) and dynamic high-contrast QR codes. When a cardholder is unconscious, injured, or unable to communicate, first responders tap any smartphone against the card to view lifesaving clinical information in under 2 seconds without requiring an application download.
+
+## Core Features & Hardware Specifications
+- **Contactless NFC Chip**: High-precision NXP NTAG213 silicon chip operating at 13.56 MHz (ISO/IEC 14443 Type A standard).
+- **Universal Compatibility**: Natively opens in Apple Safari and Google Chrome across 100% of NFC-enabled iOS and Android smartphones. No app installation or registration needed by paramedics, doctors, or Good Samaritans.
+- **Dynamic Laser-Etched QR Fallback**: High-contrast QR code printed on the physical card for camera scanning fallback in all lighting and weather conditions.
+- **Passive Magnetic Induction**: 100% battery-free. Operates passively using magnetic fields from the scanning smartphone; never requires charging.
+- **Durable Construction**: Standard CR80 credit card dimensions (85.60 × 53.98 mm), 300 DPI high-definition dye-sublimation print, IP68 waterproof, scratch-resistant matte polycarbonate finish.
+
+## Emergency Medical Intelligence Covered
+- **Primary Emergency Vitals**: Blood group (printed prominently on front of card and digital triage HUD), Full Legal Name, Biological Gender, Date of Birth.
+- **Severe Drug Allergies**: High-priority alert banner for lethal anaphylactic triggers (e.g., Penicillin, Cephalosporins, Sulfa drugs, NSAIDs, Latex, Food Allergies).
+- **Chronic Conditions**: Critical ongoing medical issues (Type 1/Type 2 Diabetes, Hypertension, Cardiac Stents, Pacemakers, Asthma, Epilepsy).
+- **Active Prescriptions**: Daily medication schedules and dosages (Insulin, Anti-coagulants, Beta-blockers) to prevent fatal pharmaceutical contraindications during emergency surgery.
+- **Next-of-Kin (ICE) Direct Dialing**: One-click dialing buttons to designated emergency contacts, spouse, parents, or primary physician with automatic GPS WhatsApp alerts.
+- **Resuscitation Directives**: Code status (Full Code, DNR - Do Not Resuscitate, DNI - Do Not Intubate).
+- **Organ Donor Registry**: Official registered organ donor indicator.
+- **Diagnostic Document Vault**: Secure attachment and download of critical clinical documents (12-Lead ECG reports, blood tests, vaccination records, hospital discharge summaries).
+
+## Privacy & Security Architecture
+- **Dual-Layer Privacy**:
+  - *Layer 1 (Public Triage Layer)*: Instant emergency vitals (Blood group, severe allergies, emergency contacts) visible to all first responders for immediate lifesaving action.
+  - *Layer 2 (Confidential Vault)*: Sensitive medical documents and full clinical histories can be protected behind an optional 4-digit PIN set by the patient.
+- **Encrypted Profile Updates**: Cardholders can update emergency contacts, new prescriptions, and recent diagnoses anytime online via the Patient Health Vault without needing to replace the physical card.
+
+## Official Pricing in India (INR)
+- **Single Emergency Card**: ₹299 (One-time hardware fee. Includes 1x custom NFC card with laser-etched QR, lifetime cloud profile access, zero monthly/annual subscription fees, and free Pan-India delivery).
+- **Family 4-Pack Safeguard**: ₹899 (Save ₹297 compared to individual cards. Includes 4x individualized NFC cards for parents, spouse, and children with centralized family dashboard management).
+
+## Emergency Service Guidelines (India)
+- **National Emergency Helpline**: 112
+- **National Ambulance Helpline**: 108
+- **Legal Protection**: Aligned with the Supreme Court of India Good Samaritan Guidelines, enabling rapid bystander and EMS triage without administrative friction.
+
+## Official Web Links
+- Website: https://flashxhealth.com
+- Order / Store: https://flashxhealth.com/store
+- Patient Emergency Demo: https://flashxhealth.com/p/demo1
+- Patient Health Vault Dashboard: https://flashxhealth.com/dashboard
+- Sitemap: https://flashxhealth.com/sitemap.xml
